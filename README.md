@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/ferrari-header.png" width="100%" alt="Burndeck: Multi-GPU and LLM Pit-Wall Telemetry"></p>
+
 # burndeck
 
 Cinematic GPU + LLM telemetry for multi-GPU rigs.
